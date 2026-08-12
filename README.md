@@ -1,16 +1,27 @@
-## Hi there 👋
+# Oi, eu sou a Laura!🌸
 
-<!--
-**lautomazelli/lautomazelli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Estudante de Desenvolvimento Front-end
 
-Here are some ideas to get you started:
+Estou começando minha trajetória em **desenvolvimento web**, aprendendo através de cursos, projetos práticos e muita experimentação e tentativas ✨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Meu foco está em **Front-end**, aprofundando conhecimentos em HTML, CSS e JavaScript, além de boas práticas com Git e GitHub.
+
+> Entre alguns códigos, umas canecas de café e muita curiosidade, sempre estou criando e aprendendo 💖
+
+
+### Tecnologias que você vai ver por aqui: 
+
+HTML5 · CSS3 · JavaScript · Git · GitHub
+
+### Atualmente estudando:
+
+- Desenvolvimento Front-end
+- JavaScript
+- Git e GitHub
+
+
+### Projetos e estudos
+
+📚 [EBAC](https://github.com/lautomazelli/ebac) - atividades desenvolvidas durante minha formação em Front-end.
+
+💻 [Projetos](https://github.com/lautomazelli/projetos) - projetos práticos desenvolvidos durante meus estudos independentes.
